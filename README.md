@@ -1,4 +1,4 @@
-# 26年12月17日最新 全网最低价 GPT Plus 充值教程，GPTPLUS 133元/月，Pro20x 1140/月，无需海外银行卡 ，1-2分钟操作好
+# 26年12月24日最新 全网最低价 GPT Plus 充值教程，GPTPLUS 133元/月，Pro20x 1140/月，无需海外银行卡 ，1-2分钟操作好
 
 ### **不需要个人开卡**，使用可靠的**一键式充值网站**进行GPT充值。 另有Claude、Grok、Gemini充值
 
@@ -10,7 +10,7 @@
 | **GPT Plus** | **133 元 / 月** |
 | **GPT Pro 100** | **660 元 / 月** |
 | **GPT Pro 200** | **1140 元 / 月** |
-| **GPT Pro 500** | **3300 元 / 月** |
+| **GPT Pro 500** | **3275 元 / 月** |
 
 
 关于如何选择套餐：[点击查看 GPT 各套餐权益完整对比](https://github.com/luoyangdekai/chatgpt-plus-pro-Recharge-China/blob/main/GPT-Plans-Comparison.md)
